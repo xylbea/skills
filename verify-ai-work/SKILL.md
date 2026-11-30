@@ -1,6 +1,6 @@
 ---
 name: verify-ai-work
-description: Direct AI agents to do work and verify their deliverables before accepting them: write a task brief with locked specs and veto items, keep a rollback version, inspect the actual artifact (open it, run it, count bytes, sample frames) instead of trusting self-reports, and send failures back against specific spec lines. Use when the user delegates building, coding, modeling, writing or fixing work to AI agents or tools and wants the result checked properly, or when an AI's delivery does not match what was asked. 指挥 AI 干活的验收流程：先锁规格再派活，收活只验产物本体、不采信自报，不合格按规格条目打回，通过前保留回滚点。
+description: "Direct AI agents to do work and verify their deliverables before accepting them: write a task brief with locked specs and veto items, keep a rollback version, inspect the actual artifact (open it, run it, count bytes, sample frames) instead of trusting self-reports, and send failures back against specific spec lines. Use when the user delegates building, coding, modeling, writing or fixing work to AI agents or tools and wants the result checked properly, or when an AI's delivery does not match what was asked. 指挥 AI 干活的验收流程：先锁规格再派活，收活只验产物本体、不采信自报，不合格按规格条目打回，通过前保留回滚点。"
 ---
 
 # Verify AI Work（AI 干活验收法）
