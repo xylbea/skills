@@ -24,3 +24,23 @@ npx skills add xylbea/skills --skill my-ai-memory
 
 - 总库仓库必须设为 **Private**，这个 Skill 只教方法，不收集、不包含任何个人信息。
 - 模板在 `my-ai-memory/templates/` 里。
+
+## verify-ai-work
+
+**AI 说做好了，先别信——验完再说。**
+
+让 AI 干活最怕的不是它做不出来，是它说做好了、其实没做好，你信了它的报告，问题拖到最后才爆。
+
+这个 Skill 是一套指挥 AI 干活的验收流程：派活前先写指令单锁死规格和否决项，留好回滚点；收活时只验产物本体（打开看、实际跑、对字节数、多角度抽查），不采信执行者的自报；不合格按规格条目打回，通过了才算交付。附指令单和验收清单两个模板。
+
+作者在真实项目里用这套流程管过多个 AI 协作交付；这份说明书已在一个零历史的 AI 上实测跑通。
+
+### 安装
+
+```bash
+npx skills add xylbea/skills --skill verify-ai-work
+```
+
+### 说明
+
+- 模板在 `verify-ai-work/templates/` 里（指令单、验收清单）。
